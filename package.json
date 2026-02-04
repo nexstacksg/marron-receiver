@@ -1,0 +1,9 @@
+{
+  "name": "nexstack-bot-receiver",
+  "version": "1.0.0",
+  "description": "Vercel Serverless Function for NexStack Bot Network",
+  "main": "api/webhook.js",
+  "dependencies": {
+    "@upstash/redis": "^1.28.0"
+  }
+}

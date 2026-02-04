@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "env": {
+    "BOT_SECRET": "nexstack-bot-mesh-v1-secret-2026-secure",
+    "UPSTASH_REDIS_REST_URL": "@required_on_vercel_dashboard",
+    "UPSTASH_REDIS_REST_TOKEN": "@required_on_vercel_dashboard"
+  }
+}
